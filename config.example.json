@@ -1,0 +1,9 @@
+{
+  "accounts": [
+    { "name": "Codex (Research)", "type": "codex", "home": "~/.codex-research" },
+    { "name": "Codex (School)", "type": "codex", "home": "~/.codex-school" },
+    { "name": "Claude (Work)", "type": "claude", "home": "~/.claude-work", "show": ["Fable", "Week"] },
+    { "name": "Claude (Personal)", "type": "claude", "home": "~/.claude-personal" },
+    { "name": "Copilot", "type": "copilot", "home": "~/.config/gh" }
+  ]
+}
